@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,615 · **Forks**: 77 · **Open issues**: 65 · **Contributors**: 40
+- **Stars**: 2,616 · **Forks**: 77 · **Open issues**: 65 · **Contributors**: 40
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 5 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last180d | 2026-06-08 | 0 | 0 | 7 | 0 | 2 | 0 |
-| 360d | 2025-12-10 | 1 | 3 | 11 | 0 | 5 | 12 |
-| last720d | 2024-12-15 | 1 | 12 | 13 | 1 | 10 | 17 |
+| 30d | 2026-11-06 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 5 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 0 | 5 | 0 | 1 | 0 |
+| last180d | 2026-06-09 | 0 | 0 | 7 | 0 | 2 | 0 |
+| 360d | 2025-12-11 | 1 | 3 | 11 | 0 | 5 | 12 |
+| last720d | 2024-12-16 | 1 | 12 | 13 | 1 | 10 | 17 |
 
 ## Release assets
 
@@ -74,17 +74,6 @@ Lowest-scoring checks:
 | [kondo-x86_64-unknown-linux-gnu.tar.gz](https://github.com/tbillington/kondo/releases/download/v0.9/kondo-x86_64-unknown-linux-gnu.tar.gz) | 1.1 MiB | `native/linux/x64/glibc` |
 | [kondo-x86_64-unknown-linux-musl.tar.gz](https://github.com/tbillington/kondo/releases/download/v0.9/kondo-x86_64-unknown-linux-musl.tar.gz) | 1.1 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **31** distros on [repology.org](https://repology.org/project/kondo). **18** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.9` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `0.9` | ✅ latest |
-| Alpine edge | `0.8` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for kondo lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kondo` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +83,4 @@ Install metadata for kondo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:10:20Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:52:35Z._
