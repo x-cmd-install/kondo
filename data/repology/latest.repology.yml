@@ -1,10 +1,25 @@
-- repo: homebrew
+- repo: nix_stable_25_11
   srcname: kondo
   visiblename: kondo
-  version: HEAD
+  version: "0.8"
   origversion: null
-  status: rolling
-  summary: Save disk space by cleaning non-essential files from software projects
+  status: outdated
+  summary: Save disk space by cleaning unneeded files from software projects
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: kondo
+  visiblename: kondo
+  version: "0.8"
+  origversion: null
+  status: outdated
+  summary: Save disk space by cleaning unneeded files from software projects
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: kondo
@@ -136,6 +151,13 @@
   origversion: null
   status: newest
   summary: Save disk space by cleaning non-essential files from software projects
+- repo: homebrew
+  srcname: kondo
+  visiblename: kondo
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Save disk space by cleaning non-essential files from software projects
 - repo: macports
   srcname: devel/kondo
   binname: kondo
@@ -197,23 +219,23 @@
 - repo: manjaro_unstable
   subrepo: extra
   srcname: kondo
-  binname: kondo-ui
-  visiblename: kondo-ui
-  version: "0.9"
-  origversion: 0.9-1
-  status: newest
-  summary: Save disk space by cleaning non-essential files from software projects (UI)
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: kondo
   binname: kondo
   visiblename: kondo
   version: "0.9"
   origversion: 0.9-1
   status: newest
   summary: Save disk space by cleaning non-essential files from software projects
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: kondo
+  binname: kondo-ui
+  visiblename: kondo-ui
+  version: "0.9"
+  origversion: 0.9-1
+  status: newest
+  summary: Save disk space by cleaning non-essential files from software projects (UI)
   licenses:
     - MIT
 - repo: nix_stable_24_05
@@ -228,28 +250,6 @@
   licenses:
     - MIT
 - repo: nix_stable_24_11
-  srcname: kondo
-  visiblename: kondo
-  version: "0.8"
-  origversion: null
-  status: outdated
-  summary: Save disk space by cleaning unneeded files from software projects
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: kondo
-  visiblename: kondo
-  version: "0.8"
-  origversion: null
-  status: outdated
-  summary: Save disk space by cleaning unneeded files from software projects
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
   srcname: kondo
   visiblename: kondo
   version: "0.8"
