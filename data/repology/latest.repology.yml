@@ -1,25 +1,13 @@
-- repo: nix_stable_25_11
+- repo: crates_io
   srcname: kondo
   visiblename: kondo
-  version: "0.8"
+  version: 0.9.0
   origversion: null
-  status: outdated
-  summary: Save disk space by cleaning unneeded files from software projects
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: kondo
-  visiblename: kondo
-  version: "0.8"
-  origversion: null
-  status: outdated
-  summary: Save disk space by cleaning unneeded files from software projects
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - MIT
+  status: newest
+  summary: |-
+    kondo is a filesystem cleaning tool that recursively searches directories
+    for known project structures and determines how much space you could save by
+    deleting the unnecessary files.
 - repo: alpine_edge
   subrepo: testing
   srcname: kondo
@@ -94,7 +82,7 @@
   binname: kondo-ui
   visiblename: kondo-ui
   version: "0.9"
-  origversion: 0.9-1
+  origversion: 0.9-2
   status: newest
   summary: Save disk space by cleaning non-essential files from software projects (UI)
   licenses:
@@ -105,7 +93,7 @@
   binname: kondo
   visiblename: kondo
   version: "0.9"
-  origversion: 0.9-1
+  origversion: 0.9-2
   status: newest
   summary: Save disk space by cleaning non-essential files from software projects
   licenses:
@@ -134,16 +122,6 @@
     - mithicspirit@aur
   licenses:
     - MIT
-- repo: crates_io
-  srcname: kondo
-  visiblename: kondo
-  version: 0.9.0
-  origversion: null
-  status: newest
-  summary: |-
-    kondo is a filesystem cleaning tool that recursively searches directories
-    for known project structures and determines how much space you could save by
-    deleting the unnecessary files.
 - repo: homebrew
   srcname: kondo
   visiblename: kondo
@@ -222,7 +200,7 @@
   binname: kondo
   visiblename: kondo
   version: "0.9"
-  origversion: 0.9-1
+  origversion: 0.9-2
   status: newest
   summary: Save disk space by cleaning non-essential files from software projects
   licenses:
@@ -233,7 +211,7 @@
   binname: kondo-ui
   visiblename: kondo-ui
   version: "0.9"
-  origversion: 0.9-1
+  origversion: 0.9-2
   status: newest
   summary: Save disk space by cleaning non-essential files from software projects (UI)
   licenses:
@@ -250,6 +228,28 @@
   licenses:
     - MIT
 - repo: nix_stable_24_11
+  srcname: kondo
+  visiblename: kondo
+  version: "0.8"
+  origversion: null
+  status: outdated
+  summary: Save disk space by cleaning unneeded files from software projects
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: kondo
+  visiblename: kondo
+  version: "0.8"
+  origversion: null
+  status: outdated
+  summary: Save disk space by cleaning unneeded files from software projects
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
   srcname: kondo
   visiblename: kondo
   version: "0.8"
@@ -312,6 +312,8 @@
   summary: Cleans node_modules, target, build, and friends from your projects
   maintainers:
     - gouranga.das.khulna@gmail.com
+  categories:
+    - Utilities
 - repo: terra_40
   srcname: rust-kondo
   binname: kondo
@@ -348,3 +350,27 @@
     - MIT
   categories:
     - Unspecified
+- repo: vaur
+  srcname: kondo-git
+  binname: kondo-git
+  visiblename: kondo-git
+  version: latest
+  origversion: latest-3
+  status: rolling
+  summary: Save disk space by cleaning non-essential files from software projects.
+  maintainers:
+    - mithicspirit@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: kondo-git
+  binname: kondo-ui-git
+  visiblename: kondo-ui-git
+  version: latest
+  origversion: latest-3
+  status: rolling
+  summary: Save disk space by cleaning non-essential files from software projects.
+  maintainers:
+    - mithicspirit@aur
+  licenses:
+    - MIT
