@@ -1,13 +1,14 @@
-- repo: crates_io
+- repo: nix_stable_25_05
   srcname: kondo
   visiblename: kondo
-  version: 0.9.0
+  version: "0.8"
   origversion: null
-  status: newest
-  summary: |-
-    kondo is a filesystem cleaning tool that recursively searches directories
-    for known project structures and determines how much space you could save by
-    deleting the unnecessary files.
+  status: outdated
+  summary: Save disk space by cleaning unneeded files from software projects
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: kondo
@@ -45,6 +46,17 @@
   summary: Fish completions for kondo
   maintainers:
     - michal@polanski.me
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: kondo
+  visiblename: kondo
+  version: "0.8"
+  origversion: null
+  status: outdated
+  summary: Save disk space by cleaning unneeded files from software projects
+  maintainers:
+    - brightone@protonmail.com
   licenses:
     - MIT
 - repo: alpine_edge
@@ -122,6 +134,16 @@
     - mithicspirit@aur
   licenses:
     - MIT
+- repo: crates_io
+  srcname: kondo
+  visiblename: kondo
+  version: 0.9.0
+  origversion: null
+  status: newest
+  summary: |-
+    kondo is a filesystem cleaning tool that recursively searches directories
+    for known project structures and determines how much space you could save by
+    deleting the unnecessary files.
 - repo: homebrew
   srcname: kondo
   visiblename: kondo
@@ -175,34 +197,23 @@
 - repo: manjaro_testing
   subrepo: extra
   srcname: kondo
-  binname: kondo-ui
-  visiblename: kondo-ui
+  binname: kondo
+  visiblename: kondo
   version: "0.9"
-  origversion: 0.9-1
+  origversion: 0.9-2
   status: newest
-  summary: Save disk space by cleaning non-essential files from software projects (UI)
+  summary: Save disk space by cleaning non-essential files from software projects
   licenses:
     - MIT
 - repo: manjaro_testing
   subrepo: extra
   srcname: kondo
-  binname: kondo
-  visiblename: kondo
-  version: "0.9"
-  origversion: 0.9-1
-  status: newest
-  summary: Save disk space by cleaning non-essential files from software projects
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: kondo
-  binname: kondo
-  visiblename: kondo
+  binname: kondo-ui
+  visiblename: kondo-ui
   version: "0.9"
   origversion: 0.9-2
   status: newest
-  summary: Save disk space by cleaning non-essential files from software projects
+  summary: Save disk space by cleaning non-essential files from software projects (UI)
   licenses:
     - MIT
 - repo: manjaro_unstable
@@ -216,29 +227,18 @@
   summary: Save disk space by cleaning non-essential files from software projects (UI)
   licenses:
     - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: kondo
+  binname: kondo
+  visiblename: kondo
+  version: "0.9"
+  origversion: 0.9-2
+  status: newest
+  summary: Save disk space by cleaning non-essential files from software projects
+  licenses:
+    - MIT
 - repo: nix_stable_24_05
-  srcname: kondo
-  visiblename: kondo
-  version: "0.8"
-  origversion: null
-  status: outdated
-  summary: Save disk space by cleaning unneeded files from software projects
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: kondo
-  visiblename: kondo
-  version: "0.8"
-  origversion: null
-  status: outdated
-  summary: Save disk space by cleaning unneeded files from software projects
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
   srcname: kondo
   visiblename: kondo
   version: "0.8"
@@ -339,17 +339,77 @@
   categories:
     - Unspecified
 - repo: terra_rawhide
-  srcname: rust-kondo
+  srcname: kondo
   binname: kondo
   visiblename: kondo
-  version: "0.9"
-  origversion: 0.9-1.fcrawhide
+  version: 0.9.0
+  origversion: 0.9.0-2.fcrawhide
   status: newest
   summary: Filesystem cleaning tool for projects
   licenses:
-    - MIT
+    - MIT AND (Apache-2.0 OR MIT) AND (Unlicense OR MIT)
   categories:
     - Unspecified
+- repo: terra_rawhide
+  srcname: kondo
+  binname: kondo
+  visiblename: kondo
+  version: 0.9.0
+  origversion: 0.9.0-2.fcrawhide
+  status: newest
+  summary: Filesystem cleaning tool for projects
+  licenses:
+    - MIT AND (Apache-2.0 OR MIT) AND (Unlicense OR MIT)
+  categories:
+    - Unspecified
+- repo: terra_rawhide
+  srcname: kondo
+  binname: kondo-debuginfo
+  visiblename: kondo-debuginfo
+  version: 0.9.0
+  origversion: 0.9.0-2.fcrawhide
+  status: newest
+  summary: Debug information for package kondo
+  licenses:
+    - MIT AND (Apache-2.0 OR MIT) AND (Unlicense OR MIT)
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: kondo
+  binname: kondo-debuginfo
+  visiblename: kondo-debuginfo
+  version: 0.9.0
+  origversion: 0.9.0-2.fcrawhide
+  status: newest
+  summary: Debug information for package kondo
+  licenses:
+    - MIT AND (Apache-2.0 OR MIT) AND (Unlicense OR MIT)
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: kondo
+  binname: kondo-debugsource
+  visiblename: kondo-debugsource
+  version: 0.9.0
+  origversion: 0.9.0-2.fcrawhide
+  status: newest
+  summary: Debug sources for package kondo
+  licenses:
+    - MIT AND (Apache-2.0 OR MIT) AND (Unlicense OR MIT)
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: kondo
+  binname: kondo-debugsource
+  visiblename: kondo-debugsource
+  version: 0.9.0
+  origversion: 0.9.0-2.fcrawhide
+  status: newest
+  summary: Debug sources for package kondo
+  licenses:
+    - MIT AND (Apache-2.0 OR MIT) AND (Unlicense OR MIT)
+  categories:
+    - Development/Debug
 - repo: vaur
   srcname: kondo-git
   binname: kondo-git
